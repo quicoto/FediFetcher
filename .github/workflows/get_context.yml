@@ -3,8 +3,8 @@ concurrency: get_context
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: '17,43 * * * *'
+  # The workflow is triggered from a cron in my server
+  # GitHub doesn't seem to want to run this
 
 jobs:
   run:
