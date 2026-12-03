@@ -4,8 +4,8 @@ concurrency: get_context
 on:
   workflow_dispatch:
   schedule:
-     - cron: '35 * * * *'
-     
+    - cron: '45 * * * *'
+
 jobs:
   run:
     runs-on: ubuntu-latest
