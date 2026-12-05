@@ -32,16 +32,11 @@ jobs:
         run: ls -lR
       - name: Fetch context for configured accounts
         env:
-          ACCESS_TOKEN_RICARD: ${{ secrets.ACCESS_TOKEN_RICARD }}
-          ACCESS_TOKEN_ANIME: ${{ secrets.ACCESS_TOKEN_ANIME }}
-          ACCESS_TOKEN_DEV: ${{ secrets.ACCESS_TOKEN_DEV }}
-        run: |
-          python find_posts.py \
-            --lock-hours=0 \
-            --access-token="$ACCESS_TOKEN_RICARD" \
-            --access-token="$ACCESS_TOKEN_ANIME" \
-            --access-token="$ACCESS_TOKEN_DEV" \
-            -c="./config.json"
+          FF_ACCESS_TOKEN_USER1: ${{ secrets.ACCESS_TOKEN_RICARD }}
+          FF_ACCESS_TOKEN_USER2: ${{ secrets.ACCESS_TOKEN_ANIME }}
+          FF_ACCESS_TOKEN_USER3: ${{ secrets.ACCESS_TOKEN_DEV }}
+        run: python find_posts.py --lock-hours=0 -c="./config.json"
+
       - name: Upload artifacts
         uses: actions/upload-artifact@v7
         with:
