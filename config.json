@@ -3,4 +3,5 @@
   "home-timeline-length": 75,
   "max-followings": 80,
   "from-notifications": 1
+  "http-timeout": 30
 }
