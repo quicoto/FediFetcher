@@ -2,7 +2,7 @@
   "server": "ricard.social",
   "home-timeline-length": 200,
   "max-followings": 0,
-  "from-notifications": 1,
+  "from-notifications": 0,
   "backfill-mentioned-users": 0,
   "reply-interval-in-hours": 0,
   "http-timeout": 30
